@@ -1,0 +1,21 @@
+spring:
+  webflux:
+    multipart:
+      max-in-memory-size: 512KB
+      max-parts: 3
+      max-disk-usage-per-part: 1024KB
+      max-headers-size: 5KB
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/webflux?useSSL=false&useUnicode=yes&characterEncoding=UTF-8&characterSetResults=UTF-8&autoReconnect=true&createDatabaseIfNotExist=true&serverTimezone=Asia/Colombo
+    username: root
+    password: 12345678
+    pool:
+      initial-size: 10
+      max-size: 20
+
+server:
+  port: 8098
+
+file:
+  upload:
+    storage: D:\ProjectData\WebfluxFileUpload\uploads
